@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Alok Dubey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+    <div class="bg-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <header class="navbar-container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">AD<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="contact.html" class="nav-link-btn">Hire Me</a></li>
+            </ul>
+            <button class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        </nav>
+    </header>
+
+    <main class="subpage-main">
+        <section class="projects-section scroll-reveal" style="padding-top: 10rem;">
+            <div class="container">
+                <div class="projects-header">
+                    <h2 class="section-title">Selected Lab Works<span>.</span></h2>
+                    <div class="filter-controls">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="premium">Premium</button>
+                    </div>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card glass-card mix premium" data-tilt>
+                        <div class="project-img-placeholder"><span class="img-lbl">[ Render Matrix 01 ]</span></div>
+                        <div class="project-info">
+                            <span class="project-tag">Luxury / Interactive</span>
+                            <h3>Aether Engine Platform</h3>
+                            <p>Custom micro-interaction engine featuring high rendering thresholds.</p>
+                            <div class="project-tech"><span>GSAP</span><span>Vanilla JS</span></div>
+                            <div class="project-links">
+                                <a href="#" class="pro-link"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="pro-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-wrapper"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Alok Dubey.</p></div></div></footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
